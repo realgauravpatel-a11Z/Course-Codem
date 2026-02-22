@@ -1,0 +1,448 @@
+/*old css*/
+/*.parent {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+    text-align: center;
+    border: 0.3px solid black;
+}
+
+.div1 {
+    grid-column: span 5 / span 5;
+    border: 0.3px solid black;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.div2 {
+    grid-column: span 4 / span 4;
+    grid-column-start: 2;
+    grid-row-start: 2;
+    border: 0.3px solid black;
+    margin-right: 80px;
+    margin-left: -90px;
+
+
+}
+
+.div3 {
+    grid-row: span 2 / span 2;
+    grid-row-start: 4;
+    border: 0.3px solid black;
+    margin-left: 12px;
+}
+
+.div4 {
+    grid-row: span 2 / span 2;
+    grid-row-start: 4;
+    border: 0.3px solid black;
+    margin-left: 8px;
+}
+
+.div5 {
+    grid-row: span 2 / span 2;
+    grid-row-start: 4;
+    border: 0.3px solid black;
+    margin-left: 8px;
+}
+
+.div6 {
+    grid-row: span 2 / span 2;
+    grid-row-start: 4;
+    border: 0.3px solid black;
+    margin-left: 8px;
+}
+
+.div7 {
+    grid-row: span 2 / span 2;
+    grid-row-start: 4;
+    border: 0.3px solid black;
+    margin-right: 12px;
+    margin-left: 8px;
+
+}
+
+/*Div Over*/
+/* python image */
+.cardimgpy {
+    width: 150px;
+    height: 40px;
+
+}
+
+.pydivimg {
+    margin-bottom: 20px;
+}
+
+/* java image */
+.jvdivimg {
+    margin-bottom: 20px;
+}
+
+.cardimgjv {
+    margin-top: 10px;
+    width: 100px;
+    height: 50px;
+}
+
+/* Html image */
+.htdivimg {
+    margin-bottom: 15px;
+    margin-top: 10px;
+}
+
+.cardimght {
+    width: 110px;
+    height: 70px;
+}
+
+/* AI & ML image */
+.amdivimg {
+    margin-bottom: 15px;
+}
+
+.cardimgam {
+    margin-top: 9px;
+    margin-right: 10px;
+    width: 135px;
+    height: 60px;
+}
+
+/* cs image */
+.cardimgcs {
+    width: 150px;
+    height: 70px;
+
+}
+
+.csdivimg {
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+/*quote*/
+.qot {
+    font-size: 10px;
+}
+
+
+/*deff*/
+/*New CSS*/
+/* Importing a clean, professional font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap');
+
+:root {
+  --primary-color: #2563eb; /* Modern Blue */
+  --text-main: #1f2937;
+  --text-light: #6b7280;
+  --bg-color: #f8fafc;
+  --card-bg: #ffffff;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Header Section */
+.header-container {
+  width: 100%;
+  max-width: 800px;
+  padding: 2rem;
+  text-align: center;
+  border-bottom: 2px solid #e2e8f0;
+  margin-bottom: 3rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+  color: var(--primary-color);
+  margin: 0;
+}
+
+/* Welcome Card */
+.welcome-card {
+  background: var(--card-bg);
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  max-width: 700px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.welcome-card:hover {
+  transform: translateY(-5px);
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: var(--text-main);
+}
+
+.quote {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--text-light);
+  font-style: italic;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.welcome-card::before {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 4px;
+  background: var(--primary-color);
+  margin: 0 auto 1.5rem;
+  border-radius: 2px;
+}
+
+
+
+
+
+
+/* Grid Container for the Courses */
+.courses-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.div3, .div4, .div5, .div6 {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.div3:hover, .div4:hover, .div5:hover, .div6:hover, .div7:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  border-color: var(--primary-color);
+}
+
+/* Image Container Styling */
+.pydivimg, .jvdivimg, .htdivimg, .amdivimg, .csdivimg {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1f5f9;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+
+.cardimgpy, .cardimgjv, .cardimght, .cardimgam, .cardimgcs {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+
+.div3 h2, .div4 h2, .div5 h2, .div6 h2, .div7 h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 10px 0 0 0;
+  color: var(--text-main);
+}
+
+
+
+/* Section for text appearing after the course grid */
+.content-footer-text {
+  width: 100%;
+  max-width: 900px;
+  margin: 80px auto; /* Large gap from the course grid */
+  padding: 0 20px;
+  text-align: center;
+}
+
+.content-footer-text h3 {
+  font-size: 2.2rem;
+  color: var(--text-main);
+  margin-bottom: 25px;
+  position: relative;
+  display: inline-block;
+}
+
+/* Subtle underline accent */
+.content-footer-text h3::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 25%;
+  width: 50%;
+  height: 3px;
+  background: var(--primary-color);
+  border-radius: 2px;
+}
+
+.description-box {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: var(--text-light);
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+  margin-top: 30px;
+}
+
+.description-box p {
+  margin-bottom: 20px;
+}
+
+.highlight-text {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+
+/* Slide Up Button */
+.cta-button {
+  display: inline-block;
+  padding: 16px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  border: none;
+  border-radius: 50px; 
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+  margin-top: 20px;
+}
+
+.cta-button:hover {
+  transform: translateY(-3px); 
+  box-shadow: 0 8px 25px rgba(37, 99, 235, 0.4);
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
+}
+
+.cta-button:active {
+  transform: translateY(-1px);
+}
+
+
+.button-wrapper {
+  text-align: center;
+  margin: 40px 0;
+}
+
+
+
+footer {
+background-color: #1e293b;
+color: #f8fafc;
+padding: 60px 20px 30px;
+width: 100%;
+margin-top: 80px;
+font-family: 'Inter', sans-serif;
+}
+
+.footer-container {
+max-width: 1100px;
+margin: 0 auto;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 40px;
+}
+
+.footer-section h4 {
+color: #3b82f6;
+font-size: 1.2rem;
+margin-bottom: 20px;
+font-weight: 700;
+}
+
+.footer-section p {
+font-size: 0.95rem;
+line-height: 1.6;
+color: #cbd5e1;
+}
+
+.contact-links {
+list-style: none;
+padding: 0;
+}
+
+.contact-links li {
+margin-bottom: 12px;
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+.contact-links a {
+color: #f8fafc;
+text-decoration: none;
+transition: color 0.3s;
+}
+
+.contact-links a:hover {
+color: #3b82f6;
+}
+
+.social-icons {
+display: flex;
+gap: 15px;
+margin-top: 15px;
+}
+
+.social-icons a {
+font-size: 1.5rem;
+text-decoration: none;
+transition: transform 0.3s ease;
+}
+
+.social-icons a:hover {
+transform: scale(1.2);
+}
+
+.footer-bottom {
+text-align: center;
+margin-top: 50px;
+padding-top: 20px;
+border-top: 1px solid #334155;
+font-size: 0.85rem;
+color: #94a3b8;
+}
+
+@media (max-width: 650px) {
+.footer-container { text-align: center; }
+.contact-links li { justify-content: center; }
+.social-icons { justify-content: center; }
+}
